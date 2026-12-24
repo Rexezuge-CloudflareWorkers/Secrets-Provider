@@ -19,7 +19,7 @@
     "globals": "^17.15.x",
     "jsonc-parser": "^3.3.x",
     "prettier": "^3.10.x",
-    "typescript": "^6.0.x",
+    "typescript": "^7.1.x",
     "typescript-eslint": "^8.76.x",
     "wrangler": "^4.176.x"
   },
