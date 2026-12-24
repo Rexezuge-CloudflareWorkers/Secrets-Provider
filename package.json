@@ -21,7 +21,7 @@
     "prettier": "^3.10.x",
     "typescript": "^6.0.x",
     "typescript-eslint": "^8.76.x",
-    "wrangler": "^4.173.x"
+    "wrangler": "^4.176.x"
   },
   "dependencies": {}
 }
